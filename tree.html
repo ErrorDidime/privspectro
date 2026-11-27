@@ -7,27 +7,27 @@
 <link href="https://fonts.googleapis.com/css2?family=Castoro&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:'Castoro',Georgia,serif}
-.laventon-tree{position:relative;width:min(94vw,calc(90vh * 1.6516));aspect-ratio:1024/620;border:3px solid #5c4328;box-shadow:0 10px 35px rgba(0,0,0,.85);user-select:none;background:#2b1d12}
-.laventon-tree .lt-bg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1}
+body{margin:0;padding:24px;background:#1a120b;font-family:'Castoro',Georgia,serif}
+.laventon-tree{position:relative;width:1920px;height:1163px;margin:0 auto;border:3px solid #5c4328;box-shadow:0 10px 35px rgba(0,0,0,.85);user-select:none;background:#2b1d12}
+.laventon-tree .lt-bg{position:absolute;top:0;left:0;width:1920px;height:1163px;display:block;z-index:1}
 .laventon-tree .lt-radio{display:none!important}
-.laventon-tree .lt-pin{position:absolute;width:3.2%;height:6.6%;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5;transition:box-shadow .2s ease,background .2s ease}
-.laventon-tree .lt-pin.lt-pin-sm{width:2.1%;height:4.4%}
-.laventon-tree .lt-pin:hover{background:rgba(255,224,130,.28);box-shadow:0 0 14px 4px rgba(255,215,100,.95);z-index:15}
-.laventon-tree .lt-pin::after{content:attr(data-name);position:absolute;bottom:118%;left:50%;transform:translateX(-50%);background:#2b1d12;color:#f4e8d1;border:1px solid #b58d4c;padding:5px 11px;font-size:14px;line-height:1.2;white-space:nowrap;border-radius:3px;box-shadow:0 4px 10px rgba(0,0,0,.75);opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
+.laventon-tree .lt-pin{position:absolute;width:60px;height:76px;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5;transition:box-shadow .2s ease,background .2s ease}
+.laventon-tree .lt-pin.lt-pin-sm{width:40px;height:50px}
+.laventon-tree .lt-pin:hover{background:rgba(255,224,130,.28);box-shadow:0 0 16px 5px rgba(255,215,100,.95);z-index:15}
+.laventon-tree .lt-pin::after{content:attr(data-name);position:absolute;bottom:118%;left:50%;transform:translateX(-50%);background:#2b1d12;color:#f4e8d1;border:1px solid #b58d4c;padding:6px 12px;font-size:15px;line-height:1.2;white-space:nowrap;border-radius:3px;box-shadow:0 4px 10px rgba(0,0,0,.75);opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
 .laventon-tree .lt-pin:hover::after{opacity:1;transform:translateX(-50%) translateY(-2px)}
 .laventon-tree .lt-pin.lt-right::after{left:auto;right:0;transform:translateX(0)}
 .laventon-tree .lt-pin.lt-right:hover::after{transform:translateY(-2px)}
-.laventon-tree .lt-box{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;max-width:92vw;height:340px;max-height:85vh;background:#f3e7cf;border:2px solid #6b4c2a;outline:1px solid #b89252;outline-offset:-5px;box-shadow:0 0 0 9999px rgba(14,9,5,.78),0 14px 36px rgba(0,0,0,.92);z-index:30;padding:20px;color:#2b1d12}
+.laventon-tree .lt-box{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:640px;max-width:92vw;height:360px;max-height:85vh;background:#f3e7cf;border:2px solid #6b4c2a;outline:1px solid #b89252;outline-offset:-5px;box-shadow:0 0 0 9999px rgba(14,9,5,.78),0 14px 36px rgba(0,0,0,.92);z-index:30;padding:22px;color:#2b1d12}
 .laventon-tree .lt-radio:checked+.lt-pin+.lt-box{display:block;animation:ltFadeIn .2s ease}
 @keyframes ltFadeIn{from{opacity:0;transform:translate(-50%,-48%) scale(.97)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-.laventon-tree .lt-x{position:absolute;top:10px;right:12px;width:26px;height:26px;line-height:24px;text-align:center;background:#6b4c2a;color:#f3e7cf;font-size:18px;font-weight:bold;border-radius:2px;cursor:pointer;z-index:35}
+.laventon-tree .lt-x{position:absolute;top:10px;right:12px;width:28px;height:28px;line-height:26px;text-align:center;background:#6b4c2a;color:#f3e7cf;font-size:18px;font-weight:bold;border-radius:2px;cursor:pointer;z-index:35}
 .laventon-tree .lt-x:hover{background:#8f2d22}
 .laventon-tree .lt-box-inner{display:flex;gap:18px;height:100%;align-items:stretch}
-.laventon-tree .lt-box-inner img{width:185px;height:100%;object-fit:cover;border:1px solid #6b4c2a;flex-shrink:0}
+.laventon-tree .lt-box-inner img{width:195px;height:100%;object-fit:cover;border:1px solid #6b4c2a;flex-shrink:0}
 .laventon-tree .lt-info{flex:1;display:flex;flex-direction:column;overflow:hidden;padding-right:18px}
-.laventon-tree .lt-info h4{margin:0 0 10px 0;padding-bottom:6px;border-bottom:1px solid #b89252;font-size:21px;color:#4a2e16}
-.laventon-tree .lt-desc{font-size:14.5px;line-height:1.55;overflow-y:auto;padding-right:6px;text-align:justify;user-select:text}
+.laventon-tree .lt-info h4{margin:0 0 10px 0;padding-bottom:6px;border-bottom:1px solid #b89252;font-size:22px;color:#4a2e16}
+.laventon-tree .lt-desc{font-size:15px;line-height:1.55;overflow-y:auto;padding-right:6px;text-align:justify;user-select:text}
 .laventon-tree .lt-desc::-webkit-scrollbar{width:5px}
 .laventon-tree .lt-desc::-webkit-scrollbar-thumb{background:#8c6941;border-radius:2px}
 </style>
@@ -39,143 +39,144 @@ body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:cente
 
   <!-- 1. MORI -->
   <input type="radio" name="lt-modal" id="lt-mori" class="lt-radio">
-  <label for="lt-mori" class="lt-pin" style="left: 13.7%; top: 18.2%;" data-name="Mori Laventon"></label>
+  <label for="lt-mori" class="lt-pin" style="left: 263px; top: 212px;" data-name="Mori Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Mori"><div class="lt-info"><h4>Mori Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci, daty, powiązania rodzinne i historię...</div></div></div></div>
 
   <!-- 2. SONIA -->
   <input type="radio" name="lt-modal" id="lt-sonia" class="lt-radio">
-  <label for="lt-sonia" class="lt-pin" style="left: 19.6%; top: 18.2%;" data-name="Sonia d'Espoir"></label>
+  <label for="lt-sonia" class="lt-pin" style="left: 376px; top: 212px;" data-name="Sonia d'Espoir"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Sonia"><div class="lt-info"><h4>Sonia d'Espoir</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 3. TIMOTHY -->
   <input type="radio" name="lt-modal" id="lt-timothy" class="lt-radio">
-  <label for="lt-timothy" class="lt-pin" style="left: 33.4%; top: 18.2%;" data-name="Timothy d'Espoir"></label>
+  <label for="lt-timothy" class="lt-pin" style="left: 641px; top: 212px;" data-name="Timothy d'Espoir"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Timothy"><div class="lt-info"><h4>Timothy d'Espoir</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 4. EDMUND -->
   <input type="radio" name="lt-modal" id="lt-edmund" class="lt-radio">
-  <label for="lt-edmund" class="lt-pin" style="left: 11.4%; top: 32.0%;" data-name="Edmund Laventon"></label>
+  <label for="lt-edmund" class="lt-pin" style="left: 219px; top: 372px;" data-name="Edmund Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Edmund"><div class="lt-info"><h4>Edmund Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 5. HAZEL -->
   <input type="radio" name="lt-modal" id="lt-hazel" class="lt-radio">
-  <label for="lt-hazel" class="lt-pin" style="left: 22.8%; top: 32.0%;" data-name="Hazel d'Espoir"></label>
+  <label for="lt-hazel" class="lt-pin" style="left: 438px; top: 372px;" data-name="Hazel d'Espoir"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Hazel"><div class="lt-info"><h4>Hazel d'Espoir</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 6. OSWALD -->
   <input type="radio" name="lt-modal" id="lt-oswald" class="lt-radio">
-  <label for="lt-oswald" class="lt-pin" style="left: 30.2%; top: 32.0%;" data-name="Oswald d'Espoir"></label>
+  <label for="lt-oswald" class="lt-pin" style="left: 580px; top: 372px;" data-name="Oswald d'Espoir"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Oswald"><div class="lt-info"><h4>Oswald d'Espoir</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 7. BEATRICE -->
   <input type="radio" name="lt-modal" id="lt-beatrice" class="lt-radio">
-  <label for="lt-beatrice" class="lt-pin" style="left: 38.6%; top: 32.0%;" data-name="Beatrice Laventon"></label>
+  <label for="lt-beatrice" class="lt-pin" style="left: 741px; top: 372px;" data-name="Beatrice Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Beatrice"><div class="lt-info"><h4>Beatrice Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 8. PIERRE -->
   <input type="radio" name="lt-modal" id="lt-pierre" class="lt-radio">
-  <label for="lt-pierre" class="lt-pin" style="left: 16.0%; top: 45.2%;" data-name="Pierre d'Espoir"></label>
+  <label for="lt-pierre" class="lt-pin" style="left: 307px; top: 526px;" data-name="Pierre d'Espoir"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Pierre"><div class="lt-info"><h4>Pierre d'Espoir</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 9. WISERIA -->
   <input type="radio" name="lt-modal" id="lt-wiseria" class="lt-radio">
-  <label for="lt-wiseria" class="lt-pin" style="left: 28.1%; top: 45.2%;" data-name="Wiseria Laventon"></label>
+  <label for="lt-wiseria" class="lt-pin" style="left: 539px; top: 526px;" data-name="Wiseria Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Wiseria"><div class="lt-info"><h4>Wiseria Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 10. EDITH -->
   <input type="radio" name="lt-modal" id="lt-edith" class="lt-radio">
-  <label for="lt-edith" class="lt-pin" style="left: 23.6%; top: 58.1%;" data-name="Edith Laventon"></label>
+  <label for="lt-edith" class="lt-pin" style="left: 453px; top: 676px;" data-name="Edith Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Edith"><div class="lt-info"><h4>Edith Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 11. CYRUS -->
   <input type="radio" name="lt-modal" id="lt-cyrus" class="lt-radio">
-  <label for="lt-cyrus" class="lt-pin" style="left: 36.6%; top: 58.1%;" data-name="Cyrus Laventon"></label>
+  <label for="lt-cyrus" class="lt-pin" style="left: 703px; top: 676px;" data-name="Cyrus Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Cyrus"><div class="lt-info"><h4>Cyrus Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 12. ELEONORE -->
   <input type="radio" name="lt-modal" id="lt-eleonore" class="lt-radio">
-  <label for="lt-eleonore" class="lt-pin" style="left: 44.1%; top: 58.1%;" data-name="Eleonore Valenne"></label>
+  <label for="lt-eleonore" class="lt-pin" style="left: 847px; top: 676px;" data-name="Eleonore Valenne"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Eleonore"><div class="lt-info"><h4>Eleonore Valenne</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 13. LAMBERT -->
   <input type="radio" name="lt-modal" id="lt-lambert" class="lt-radio">
-  <label for="lt-lambert" class="lt-pin" style="left: 52.3%; top: 58.1%;" data-name="Lambert Laventon"></label>
+  <label for="lt-lambert" class="lt-pin" style="left: 1004px; top: 676px;" data-name="Lambert Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Lambert"><div class="lt-info"><h4>Lambert Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 14. TUTANIA -->
   <input type="radio" name="lt-modal" id="lt-tutania" class="lt-radio">
-  <label for="lt-tutania" class="lt-pin lt-pin-sm" style="left: 59.0%; top: 53.0%;" data-name="Tutania Laventon"></label>
+  <label for="lt-tutania" class="lt-pin lt-pin-sm" style="left: 1133px; top: 616px;" data-name="Tutania Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Tutania"><div class="lt-info"><h4>Tutania Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 15. EDGAR -->
   <input type="radio" name="lt-modal" id="lt-edgar" class="lt-radio">
-  <label for="lt-edgar" class="lt-pin" style="left: 33.7%; top: 75.5%;" data-name="Edgar Laventon"></label>
+  <label for="lt-edgar" class="lt-pin" style="left: 647px; top: 878px;" data-name="Edgar Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Edgar"><div class="lt-info"><h4>Edgar Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 16. MADELEINE -->
   <input type="radio" name="lt-modal" id="lt-madeleine" class="lt-radio">
-  <label for="lt-madeleine" class="lt-pin" style="left: 51.3%; top: 69.5%;" data-name="Madeleine Laventon"></label>
+  <label for="lt-madeleine" class="lt-pin" style="left: 985px; top: 808px;" data-name="Madeleine Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Madeleine"><div class="lt-info"><h4>Madeleine Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 17. HERBERT (senior) -->
   <input type="radio" name="lt-modal" id="lt-herbert-sr" class="lt-radio">
-  <label for="lt-herbert-sr" class="lt-pin" style="left: 71.1%; top: 74.8%;" data-name="Herbert Laventon"></label>
+  <label for="lt-herbert-sr" class="lt-pin" style="left: 1365px; top: 870px;" data-name="Herbert Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Herbert"><div class="lt-info"><h4>Herbert Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 18. ARTEM -->
   <input type="radio" name="lt-modal" id="lt-artem" class="lt-radio">
-  <label for="lt-artem" class="lt-pin lt-right" style="left: 62.6%; top: 31.5%;" data-name="Artem Laventon"></label>
+  <label for="lt-artem" class="lt-pin lt-right" style="left: 1202px; top: 366px;" data-name="Artem Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Artem"><div class="lt-info"><h4>Artem Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 19. HERBERT (junior) -->
   <input type="radio" name="lt-modal" id="lt-herbert-jr" class="lt-radio">
-  <label for="lt-herbert-jr" class="lt-pin lt-right" style="left: 70.0%; top: 31.5%;" data-name="Herbert Laventon"></label>
+  <label for="lt-herbert-jr" class="lt-pin lt-right" style="left: 1344px; top: 366px;" data-name="Herbert Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Herbert"><div class="lt-info"><h4>Herbert Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 20. RUBUS -->
   <input type="radio" name="lt-modal" id="lt-rubus" class="lt-radio">
-  <label for="lt-rubus" class="lt-pin lt-right" style="left: 76.7%; top: 31.5%;" data-name="Rubus Laventon"></label>
+  <label for="lt-rubus" class="lt-pin lt-right" style="left: 1473px; top: 366px;" data-name="Rubus Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Rubus"><div class="lt-info"><h4>Rubus Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 21. GINA -->
   <input type="radio" name="lt-modal" id="lt-gina" class="lt-radio">
-  <label for="lt-gina" class="lt-pin lt-right" style="left: 83.2%; top: 31.5%;" data-name="Gina Laventon"></label>
+  <label for="lt-gina" class="lt-pin lt-right" style="left: 1597px; top: 366px;" data-name="Gina Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Gina"><div class="lt-info"><h4>Gina Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 22. ANGELA -->
   <input type="radio" name="lt-modal" id="lt-angela" class="lt-radio">
-  <label for="lt-angela" class="lt-pin lt-right" style="left: 69.3%; top: 44.8%;" data-name="Angela Laventon"></label>
+  <label for="lt-angela" class="lt-pin lt-right" style="left: 1331px; top: 521px;" data-name="Angela Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Angela"><div class="lt-info"><h4>Angela Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 23. VESPER -->
   <input type="radio" name="lt-modal" id="lt-vesper" class="lt-radio">
-  <label for="lt-vesper" class="lt-pin lt-right" style="left: 79.9%; top: 44.8%;" data-name="Vesper Laventon"></label>
+  <label for="lt-vesper" class="lt-pin lt-right" style="left: 1534px; top: 521px;" data-name="Vesper Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Vesper"><div class="lt-info"><h4>Vesper Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 24. TRIFLA -->
   <input type="radio" name="lt-modal" id="lt-trifla" class="lt-radio">
-  <label for="lt-trifla" class="lt-pin lt-right" style="left: 88.2%; top: 44.8%;" data-name="Trifla Laventon"></label>
+  <label for="lt-trifla" class="lt-pin lt-right" style="left: 1693px; top: 521px;" data-name="Trifla Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Trifla"><div class="lt-info"><h4>Trifla Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 25. LIONEL -->
   <input type="radio" name="lt-modal" id="lt-lionel" class="lt-radio">
-  <label for="lt-lionel" class="lt-pin lt-right" style="left: 65.5%; top: 58.1%;" data-name="Lionel Laventon"></label>
+  <label for="lt-lionel" class="lt-pin lt-right" style="left: 1258px; top: 676px;" data-name="Lionel Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Lionel"><div class="lt-info"><h4>Lionel Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 26. IRIS -->
   <input type="radio" name="lt-modal" id="lt-iris" class="lt-radio">
-  <label for="lt-iris" class="lt-pin lt-right" style="left: 72.8%; top: 58.1%;" data-name="Iris Laventon"></label>
+  <label for="lt-iris" class="lt-pin lt-right" style="left: 1398px; top: 676px;" data-name="Iris Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Iris"><div class="lt-info"><h4>Iris Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 27. DALIA -->
   <input type="radio" name="lt-modal" id="lt-dalia" class="lt-radio">
-  <label for="lt-dalia" class="lt-pin lt-right" style="left: 79.3%; top: 58.1%;" data-name="Dalia Laventon"></label>
+  <label for="lt-dalia" class="lt-pin lt-right" style="left: 1523px; top: 676px;" data-name="Dalia Laventon"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Dalia"><div class="lt-info"><h4>Dalia Laventon</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 
   <!-- 28. MORTEN -->
   <input type="radio" name="lt-modal" id="lt-morten" class="lt-radio">
-  <label for="lt-morten" class="lt-pin lt-right" style="left: 89.2%; top: 58.1%;" data-name="Morten Grymm"></label>
+  <label for="lt-morten" class="lt-pin lt-right" style="left: 1713px; top: 676px;" data-name="Morten Grymm"></label>
   <div class="lt-box"><label for="lt-close" class="lt-x" title="Zamknij">×</label><div class="lt-box-inner"><img src="LINK_DO_PORTRETU.jpg" alt="Morten"><div class="lt-info"><h4>Morten Grymm</h4><div class="lt-desc">Tutaj wpisz opis postaci...</div></div></div></div>
 </div>
 </body>
+</html>
 </html>
