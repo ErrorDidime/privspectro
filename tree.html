@@ -6,15 +6,16 @@
 <title>Laventon Family Genealogy Tree</title>
 <link href="https://fonts.googleapis.com/css2?family=Castoro&display=swap" rel="stylesheet">
 <style>
+<style>
 *{box-sizing:border-box}
 body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:'Castoro',Georgia,serif}
 .laventon-tree{position:relative;width:min(94vw,calc(90vh * 1.6516));aspect-ratio:1024/620;border:3px solid #5c4328;box-shadow:0 10px 35px rgba(0,0,0,.85);user-select:none;background:#2b1d12}
 .laventon-tree .lt-bg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1}
 .laventon-tree .lt-radio{display:none!important}
-.laventon-tree .lt-pin{position:absolute;width:35px;height:35px;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5;transition:box-shadow .2s ease,background .2s ease}
+.laventon-tree .lt-pin{position:absolute;width:35px;height:35px;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5;transition:box-shadow .25s ease,background .25s ease}
 .laventon-tree .lt-pin.lt-pin-sm{width:28px;height:28px}
 .laventon-tree .lt-pin.lt-pin-lg{width:50px;height:50px}
-.laventon-tree .lt-pin:hover{background:rgba(255,224,130,.28);box-shadow:0 0 14px 4px rgba(255,215,100,.95);z-index:15}
+.laventon-tree .lt-pin:hover{background:transparent;box-shadow:0 0 22px 2px rgba(255,215,100,.65),inset 0 0 12px rgba(255,224,130,.35);z-index:15}
 .laventon-tree .lt-pin::after{content:attr(data-name);position:absolute;bottom:125%;left:50%;transform:translateX(-50%);background:#2b1d12;color:#f4e8d1;border:1px solid #b58d4c;padding:4px 10px;font-size:13px;line-height:1.2;white-space:nowrap;border-radius:3px;box-shadow:0 4px 10px rgba(0,0,0,.75);opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
 .laventon-tree .lt-pin:hover::after{opacity:1;transform:translateX(-50%) translateY(-2px)}
 .laventon-tree .lt-pin.lt-right::after{left:auto;right:0;transform:translateX(0)}
@@ -46,6 +47,7 @@ body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:cente
 .laventon-tree .lt-desc{flex:1;min-height:0;font-size:13px;line-height:1.45;overflow-y:auto;padding-right:6px;text-align:justify;user-select:text}
 .laventon-tree .lt-desc::-webkit-scrollbar{width:5px}
 .laventon-tree .lt-desc::-webkit-scrollbar-thumb{background:#8c6941;border-radius:2px}
+</style>
 </style>
 </head>
 <body>
