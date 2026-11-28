@@ -9,7 +9,8 @@
 *{box-sizing:border-box}
 body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:'Castoro',Georgia,serif}
 .laventon-tree{position:relative;width:min(94vw,calc(90vh * 1.6516));aspect-ratio:1024/620;border:3px solid #5c4328;box-shadow:0 10px 35px rgba(0,0,0,.85);user-select:none;background:#2b1d12}
-.laventon-tree .lt-bg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1}
+.laventon-tree .lt-tree-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1;pointer-events:none}
+.laventon-tree .lt-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;z-index:2;pointer-events:none}
 .laventon-tree .lt-radio{display:none!important}
 .laventon-tree .lt-pin{position:absolute;width:35px;height:35px;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;z-index:5;transition:box-shadow .25s ease,background .25s ease}
 .laventon-tree .lt-pin.lt-pin-sm{width:28px;height:28px}
@@ -50,7 +51,10 @@ body{margin:0;padding:16px;background:#1a120b;display:flex;justify-content:cente
 </head>
 <body>
 <div class="laventon-tree">
-  <img src="https://2img.net/i.imgur.com/INg53Xz.jpeg" alt="Laventon Family Genealogy Tree" class="lt-bg">
+  <video class="lt-tree-video" autoplay loop muted playsinline>
+    <source src="drzewogenetlo.mp4" type="video/mp4">
+  </video>
+  <img src="drzewo kopia najbardziej png na filmik.png" alt="Laventon Family Genealogy Tree" class="lt-bg">
   <input type="radio" name="lt-modal" id="lt-close" class="lt-radio" checked>
 
   <!-- LEGENDA (PO NAJECHANIU NAPIS "LEGENDA", PO KLIKNIĘCIU POWIĘKSZONY OBRAZEK) -->
